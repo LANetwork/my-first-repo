@@ -10,6 +10,13 @@ I always strive to give my best and contribute effectively in any task or respon
 
 ---
 
+## 🎯 Hobbies
+- 🚴 Cycling
+- 🎮 Gaming
+- 📺 Watching online videos / anime
+
+--- 
+
 ## 📫 Contact
 - 📧 Email: lanjoseph456@gmail.com 
 - 📱 Phone: 09954837214
